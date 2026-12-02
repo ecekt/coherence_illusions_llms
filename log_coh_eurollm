@@ -1,0 +1,281 @@
+Processing experiment: exp1_opnieuw with file exp_data/stimuli_exp1_final.csv
+Processing model: utter-project/EuroLLM-9B-2512
+Loading model utter-project/EuroLLM-9B-2512...
+Quartet/Octet 1
+Quartet/Octet 2
+Quartet/Octet 3
+Quartet/Octet 4
+Quartet/Octet 5
+Quartet/Octet 6
+Quartet/Octet 7
+Quartet/Octet 8
+Quartet/Octet 9
+Quartet/Octet 10
+Quartet/Octet 11
+Quartet/Octet 12
+Quartet/Octet 13
+Quartet/Octet 14
+Quartet/Octet 15
+Quartet/Octet 16
+Quartet/Octet 17
+Quartet/Octet 18
+Quartet/Octet 19
+Quartet/Octet 20
+Quartet/Octet 21
+Quartet/Octet 22
+Quartet/Octet 23
+Quartet/Octet 24
+Quartet/Octet 25
+Quartet/Octet 26
+Quartet/Octet 27
+Quartet/Octet 28
+Quartet/Octet 29
+Quartet/Octet 30
+Quartet/Octet 31
+Quartet/Octet 32
+Quartet/Octet 33
+Quartet/Octet 34
+Quartet/Octet 35
+Quartet/Octet 36
+MI_MI: mean observed critical word surprisal: 7.6635, std: 3.5356
+MI_MA: mean observed critical word surprisal: 3.2120, std: 1.9519
+MA_MI: mean observed critical word surprisal: 2.3592, std: 2.1267
+MA_MA: mean observed critical word surprisal: 1.8104, std: 1.6367
+T-test IND between MI_MI and MI_MA: t-statistic = 6.5209, p-value = 0.0000
+T-test REL between MI_MI and MI_MA: t-statistic = 10.7376, p-value = 0.0000
+T-test IND between MI_MI and MA_MI: t-statistic = 7.6057, p-value = 0.0000
+T-test REL between MI_MI and MA_MI: t-statistic = 10.6510, p-value = 0.0000
+T-test IND between MI_MI and MA_MA: t-statistic = 8.8877, p-value = 0.0000
+T-test REL between MI_MI and MA_MA: t-statistic = 11.5705, p-value = 0.0000
+T-test IND between MI_MA and MA_MI: t-statistic = 1.7478, p-value = 0.0849
+T-test REL between MI_MA and MA_MI: t-statistic = 3.9998, p-value = 0.0003
+T-test IND between MI_MA and MA_MA: t-statistic = 3.2552, p-value = 0.0017
+T-test REL between MI_MA and MA_MA: t-statistic = 8.9790, p-value = 0.0000
+T-test IND between MA_MI and MA_MA: t-statistic = 1.2098, p-value = 0.2304
+T-test REL between MA_MI and MA_MA: t-statistic = 3.8047, p-value = 0.0005
+Processing experiment: exp2_opnieuw with file exp_data/stimuli_exp2_opnieuw.csv
+Processing model: utter-project/EuroLLM-9B-2512
+Loading model utter-project/EuroLLM-9B-2512...
+Quartet/Octet 001
+Quartet/Octet 002
+Quartet/Octet 003
+Quartet/Octet 004
+Quartet/Octet 005
+Quartet/Octet 006
+Quartet/Octet 007
+Quartet/Octet 008
+Quartet/Octet 009
+Quartet/Octet 010
+Quartet/Octet 011
+Quartet/Octet 012
+Quartet/Octet 013
+Quartet/Octet 014
+Quartet/Octet 015
+Quartet/Octet 016
+Quartet/Octet 017
+Quartet/Octet 018
+Quartet/Octet 019
+Quartet/Octet 020
+Quartet/Octet 021
+Quartet/Octet 022
+Quartet/Octet 023
+Quartet/Octet 024
+Quartet/Octet 025
+Quartet/Octet 026
+Quartet/Octet 027
+Quartet/Octet 028
+Quartet/Octet 029
+Quartet/Octet 030
+Quartet/Octet 031
+Quartet/Octet 032
+Quartet/Octet 033
+Quartet/Octet 034
+Quartet/Octet 035
+Quartet/Octet 036
+RMAMI: mean observed critical word surprisal: 1.8445, std: 1.3460
+RMAMA: mean observed critical word surprisal: 1.5036, std: 1.2927
+RMIMI: mean observed critical word surprisal: 7.8254, std: 3.3726
+RMIMA: mean observed critical word surprisal: 3.7419, std: 1.9384
+PMIMA: mean observed critical word surprisal: 3.3819, std: 1.8752
+PMAMA: mean observed critical word surprisal: 1.5051, std: 1.2616
+PMIMI: mean observed critical word surprisal: 7.7103, std: 3.3002
+PMAMI: mean observed critical word surprisal: 1.7582, std: 1.3358
+T-test IND between RMAMI and RMAMA: t-statistic = 1.0808, p-value = 0.2835
+T-test REL between RMAMI and RMAMA: t-statistic = 3.5970, p-value = 0.0010
+T-test IND between RMAMI and RMIMI: t-statistic = -9.7441, p-value = 0.0000
+T-test REL between RMAMI and RMIMI: t-statistic = -12.2398, p-value = 0.0000
+T-test IND between RMAMI and RMIMA: t-statistic = -4.7565, p-value = 0.0000
+T-test REL between RMAMI and RMIMA: t-statistic = -8.0249, p-value = 0.0000
+T-test IND between RMAMI and PMIMA: t-statistic = -3.9404, p-value = 0.0002
+T-test REL between RMAMI and PMIMA: t-statistic = -6.4027, p-value = 0.0000
+T-test IND between RMAMI and PMAMA: t-statistic = 1.0884, p-value = 0.2801
+T-test REL between RMAMI and PMAMA: t-statistic = 3.3336, p-value = 0.0020
+T-test IND between RMAMI and PMIMI: t-statistic = -9.7366, p-value = 0.0000
+T-test REL between RMAMI and PMIMI: t-statistic = -12.3061, p-value = 0.0000
+T-test IND between RMAMI and PMAMI: t-statistic = 0.2692, p-value = 0.7886
+T-test REL between RMAMI and PMAMI: t-statistic = 0.8066, p-value = 0.4254
+T-test IND between RMAMA and RMIMI: t-statistic = -10.3549, p-value = 0.0000
+T-test REL between RMAMA and RMIMI: t-statistic = -13.1940, p-value = 0.0000
+T-test IND between RMAMA and RMIMA: t-statistic = -5.6834, p-value = 0.0000
+T-test REL between RMAMA and RMIMA: t-statistic = -10.4073, p-value = 0.0000
+T-test IND between RMAMA and PMIMA: t-statistic = -4.8790, p-value = 0.0000
+T-test REL between RMAMA and PMIMA: t-statistic = -7.9799, p-value = 0.0000
+T-test IND between RMAMA and PMAMA: t-statistic = -0.0051, p-value = 0.9960
+T-test REL between RMAMA and PMAMA: t-statistic = -0.0327, p-value = 0.9741
+T-test IND between RMAMA and PMIMI: t-statistic = -10.3600, p-value = 0.0000
+T-test REL between RMAMA and PMIMI: t-statistic = -13.2191, p-value = 0.0000
+T-test IND between RMAMA and PMAMI: t-statistic = -0.8105, p-value = 0.4204
+T-test REL between RMAMA and PMAMI: t-statistic = -1.7981, p-value = 0.0808
+T-test IND between RMIMI and RMIMA: t-statistic = 6.2104, p-value = 0.0000
+T-test REL between RMIMI and RMIMA: t-statistic = 11.0113, p-value = 0.0000
+T-test IND between RMIMI and PMIMA: t-statistic = 6.8124, p-value = 0.0000
+T-test REL between RMIMI and PMIMA: t-statistic = 11.2990, p-value = 0.0000
+T-test IND between RMIMI and PMAMA: t-statistic = 10.3840, p-value = 0.0000
+T-test REL between RMIMI and PMAMA: t-statistic = 13.0504, p-value = 0.0000
+T-test IND between RMIMI and PMIMI: t-statistic = 0.1443, p-value = 0.8857
+T-test REL between RMIMI and PMIMI: t-statistic = 2.0480, p-value = 0.0481
+T-test IND between RMIMI and PMAMI: t-statistic = 9.8948, p-value = 0.0000
+T-test REL between RMIMI and PMAMI: t-statistic = 12.3186, p-value = 0.0000
+T-test IND between RMIMA and PMIMA: t-statistic = 0.7896, p-value = 0.4324
+T-test REL between RMIMA and PMIMA: t-statistic = 2.6363, p-value = 0.0124
+T-test IND between RMIMA and PMAMA: t-statistic = 5.7215, p-value = 0.0000
+T-test REL between RMIMA and PMAMA: t-statistic = 10.3420, p-value = 0.0000
+T-test IND between RMIMA and PMIMI: t-statistic = -6.1341, p-value = 0.0000
+T-test REL between RMIMA and PMIMI: t-statistic = -10.8527, p-value = 0.0000
+T-test IND between RMIMA and PMAMI: t-statistic = 4.9850, p-value = 0.0000
+T-test REL between RMIMA and PMAMI: t-statistic = 8.3697, p-value = 0.0000
+T-test IND between PMIMA and PMAMA: t-statistic = 4.9127, p-value = 0.0000
+T-test REL between PMIMA and PMAMA: t-statistic = 8.3205, p-value = 0.0000
+T-test IND between PMIMA and PMIMI: t-statistic = -6.7463, p-value = 0.0000
+T-test REL between PMIMA and PMIMI: t-statistic = -11.3726, p-value = 0.0000
+T-test IND between PMIMA and PMAMI: t-statistic = 4.1722, p-value = 0.0001
+T-test REL between PMIMA and PMAMI: t-statistic = 6.8065, p-value = 0.0000
+T-test IND between PMAMA and PMIMI: t-statistic = -10.3903, p-value = 0.0000
+T-test REL between PMAMA and PMIMI: t-statistic = -13.0883, p-value = 0.0000
+T-test IND between PMAMA and PMAMI: t-statistic = -0.8150, p-value = 0.4179
+T-test REL between PMAMA and PMAMI: t-statistic = -1.9229, p-value = 0.0627
+T-test IND between PMIMI and PMAMI: t-statistic = 9.8904, p-value = 0.0000
+T-test REL between PMIMI and PMAMI: t-statistic = 12.3754, p-value = 0.0000
+Processing experiment: exp1_too with file exp_data/stimuli_too_exp1.csv
+Processing model: utter-project/EuroLLM-9B-2512
+Loading model utter-project/EuroLLM-9B-2512...
+Quartet/Octet 001
+Quartet/Octet 002
+Quartet/Octet 003
+Quartet/Octet 005
+Quartet/Octet 006
+Quartet/Octet 007
+Quartet/Octet 008
+Quartet/Octet 009
+Quartet/Octet 010
+Quartet/Octet 011
+Quartet/Octet 012
+Quartet/Octet 013
+Quartet/Octet 014
+Quartet/Octet 015
+Quartet/Octet 016
+Quartet/Octet 017
+Quartet/Octet 018
+Quartet/Octet 019
+Quartet/Octet 020
+Quartet/Octet 021
+Quartet/Octet 022
+Quartet/Octet 023
+Quartet/Octet 024
+Quartet/Octet 025
+Quartet/Octet 026
+Quartet/Octet 027
+Quartet/Octet 028
+Quartet/Octet 029
+Quartet/Octet 030
+Quartet/Octet 031
+Quartet/Octet 032
+Quartet/Octet 033
+Quartet/Octet 034
+Quartet/Octet 035
+Quartet/Octet 036
+Quartet/Octet 037
+Quartet/Octet 038
+Quartet/Octet 039
+Quartet/Octet 040
+Quartet/Octet 042
+Quartet/Octet 043
+Quartet/Octet 044
+Quartet/Octet 045
+Quartet/Octet 046
+M_M: mean observed critical word surprisal: 1.5398, std: 0.7864
+M_MM: mean observed critical word surprisal: 1.7887, std: 1.0740
+MM_M: mean observed critical word surprisal: 2.5151, std: 1.8928
+MM_MM: mean observed critical word surprisal: 3.3449, std: 2.9659
+T-test IND between M_M and M_MM: t-statistic = -1.2265, p-value = 0.2234
+T-test REL between M_M and M_MM: t-statistic = -2.8825, p-value = 0.0061
+T-test IND between M_M and MM_M: t-statistic = -3.1204, p-value = 0.0025
+T-test REL between M_M and MM_M: t-statistic = -3.9490, p-value = 0.0003
+T-test IND between M_M and MM_MM: t-statistic = -3.8577, p-value = 0.0002
+T-test REL between M_M and MM_MM: t-statistic = -4.2433, p-value = 0.0001
+T-test IND between M_MM and MM_M: t-statistic = -2.1887, p-value = 0.0313
+T-test REL between M_MM and MM_M: t-statistic = -3.6378, p-value = 0.0007
+T-test IND between M_MM and MM_MM: t-statistic = -3.2350, p-value = 0.0017
+T-test REL between M_MM and MM_MM: t-statistic = -4.1284, p-value = 0.0002
+T-test IND between MM_M and MM_MM: t-statistic = -1.5465, p-value = 0.1257
+T-test REL between MM_M and MM_MM: t-statistic = -3.4588, p-value = 0.0012
+Processing experiment: exp2_too with file exp_data/stimuli_too_exp2_encoding_ISO88591.csv
+Processing model: utter-project/EuroLLM-9B-2512
+Loading model utter-project/EuroLLM-9B-2512...
+Quartet/Octet 001
+Quartet/Octet 002
+Quartet/Octet 003
+Quartet/Octet 004
+Quartet/Octet 005
+Quartet/Octet 006
+Quartet/Octet 007
+Quartet/Octet 008
+Quartet/Octet 009
+Quartet/Octet 010
+Quartet/Octet 011
+Quartet/Octet 012
+Quartet/Octet 013
+Quartet/Octet 014
+Quartet/Octet 015
+Quartet/Octet 016
+Quartet/Octet 017
+Quartet/Octet 018
+Quartet/Octet 019
+Quartet/Octet 020
+Quartet/Octet 021
+Quartet/Octet 022
+Quartet/Octet 023
+Quartet/Octet 024
+Quartet/Octet 025
+Quartet/Octet 026
+Quartet/Octet 027
+Quartet/Octet 028
+Quartet/Octet 029
+Quartet/Octet 030
+Quartet/Octet 031
+Quartet/Octet 032
+Quartet/Octet 033
+Quartet/Octet 034
+Quartet/Octet 035
+Quartet/Octet 036
+Quartet/Octet 037
+Quartet/Octet 038
+Quartet/Octet 039
+Quartet/Octet 040
+Quartet/Octet 041
+M_M: mean observed critical word surprisal: 2.9797, std: 1.1776
+M_MM: mean observed critical word surprisal: 2.8128, std: 1.0985
+MM_M: mean observed critical word surprisal: 4.5210, std: 1.2719
+MM_MM: mean observed critical word surprisal: 7.1186, std: 2.1568
+T-test IND between M_M and M_MM: t-statistic = 0.6556, p-value = 0.5140
+T-test REL between M_M and M_MM: t-statistic = 1.2653, p-value = 0.2131
+T-test IND between M_M and MM_M: t-statistic = -5.6236, p-value = 0.0000
+T-test REL between M_M and MM_M: t-statistic = -8.5537, p-value = 0.0000
+T-test IND between M_M and MM_MM: t-statistic = -10.6525, p-value = 0.0000
+T-test REL between M_M and MM_MM: t-statistic = -13.9286, p-value = 0.0000
+T-test IND between M_MM and MM_M: t-statistic = -6.4285, p-value = 0.0000
+T-test REL between M_MM and MM_M: t-statistic = -10.5888, p-value = 0.0000
+T-test IND between M_MM and MM_MM: t-statistic = -11.2514, p-value = 0.0000
+T-test REL between M_MM and MM_MM: t-statistic = -13.3161, p-value = 0.0000
+T-test IND between MM_M and MM_MM: t-statistic = -6.5615, p-value = 0.0000
+T-test REL between MM_M and MM_MM: t-statistic = -9.8298, p-value = 0.0000

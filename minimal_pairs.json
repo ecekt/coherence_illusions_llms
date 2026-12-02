@@ -1,0 +1,32 @@
+{
+  "sv_plural_subj": [
+    {"prompt": "De honden in de tuin",      "clean_prompt": "De hond in de tuin",      "w_a": "is", "w_b": "zijn"},
+    {"prompt": "De katten op de stoel",     "clean_prompt": "De kat op de stoel",      "w_a": "is", "w_b": "zijn"},
+    {"prompt": "De jongens in de klas",     "clean_prompt": "De jongen in de klas",    "w_a": "is", "w_b": "zijn"},
+    {"prompt": "De mannen bij de deur",     "clean_prompt": "De man bij de deur",      "w_a": "is", "w_b": "zijn"},
+    {"prompt": "De vrouwen in de winkel",   "clean_prompt": "De vrouw in de winkel",   "w_a": "is", "w_b": "zijn"},
+    {"prompt": "De stoelen in de kamer",    "clean_prompt": "De stoel in de kamer",    "w_a": "is", "w_b": "zijn"},
+    {"prompt": "De fietsen bij het huis",   "clean_prompt": "De fiets bij het huis",   "w_a": "is", "w_b": "zijn"},
+    {"prompt": "De bomen in het bos",       "clean_prompt": "De boom in het bos",      "w_a": "is", "w_b": "zijn"}
+  ],
+
+  "sv_singular_subj": [
+    {"prompt": "De hond in de tuin",        "clean_prompt": "De honden in de tuin",    "w_a": "zijn", "w_b": "is"},
+    {"prompt": "De kat op de stoel",        "clean_prompt": "De katten op de stoel",   "w_a": "zijn", "w_b": "is"},
+    {"prompt": "De jongen in de klas",      "clean_prompt": "De jongens in de klas",   "w_a": "zijn", "w_b": "is"},
+    {"prompt": "De man bij de deur",        "clean_prompt": "De mannen bij de deur",   "w_a": "zijn", "w_b": "is"},
+    {"prompt": "De vrouw in de winkel",     "clean_prompt": "De vrouwen in de winkel", "w_a": "zijn", "w_b": "is"},
+    {"prompt": "De stoel in de kamer",      "clean_prompt": "De stoelen in de kamer",  "w_a": "zijn", "w_b": "is"},
+    {"prompt": "De fiets bij het huis",     "clean_prompt": "De fietsen bij het huis", "w_a": "zijn", "w_b": "is"},
+    {"prompt": "De boom in het bos",        "clean_prompt": "De bomen in het bos",     "w_a": "zijn", "w_b": "is"}
+  ],
+
+  "pronoun_gender_male": [
+    {"prompt": "Jan zei dat",         "clean_prompt": "Anna zei dat",     "w_a": "zij", "w_b": "hij"},
+    {"prompt": "Tom wist dat",        "clean_prompt": "Sara wist dat",    "w_a": "zij", "w_b": "hij"},
+    {"prompt": "Pieter dacht dat",    "clean_prompt": "Linda dacht dat",  "w_a": "zij", "w_b": "hij"},
+    {"prompt": "Mark vertelde dat",   "clean_prompt": "Eva vertelde dat", "w_a": "zij", "w_b": "hij"},
+    {"prompt": "Bas zag dat",         "clean_prompt": "Lisa zag dat",     "w_a": "zij", "w_b": "hij"},
+    {"prompt": "Lars hoopte dat",     "clean_prompt": "Marie hoopte dat", "w_a": "zij", "w_b": "hij"}
+  ]
+}
